@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Walk-in Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Walk-in Check-in</h1>
+    <form id="checkin-form">
+      <label for="userId">User ID</label>
+      <input type="text" id="userId" name="userId" required autocomplete="off" />
+
+      <label for="subject">Subject</label>
+      <input type="text" id="subject" name="subject" required autocomplete="off" />
+
+      <button type="submit">Check In</button>
+    </form>
+    <p id="status" role="status"></p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
